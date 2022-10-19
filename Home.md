@@ -12,4 +12,6 @@ Welcome to the Nomad-Train wiki!
 
 # Quick start guide
 
+# Full guide
+
 # Troubleshooting
